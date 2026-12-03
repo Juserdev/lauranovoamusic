@@ -1,67 +1,51 @@
-# AGENTS.md: lauranovoamusic
+# AGENTS.md — Laura Novoa Music
 
-This project is a React + TypeScript + Vite application. Key commands and conventions:
+Instrucciones de trabajo para agentes de programación en el repositorio oficial de **Laura Novoa Music** (`lauranovoamusic.com`).
 
-## Commands
+---
 
-| Command | Action |
+## 1. Documentos rectores (SDD)
+Antes de proponer cambios o escribir código, consulta la fuente de verdad del proyecto:
+- **Contexto de producto:** [PRODUCT.md](./PRODUCT.md)
+- **Especificación inicial:** [docs/sdd/00-prompt-maestro.md](./docs/sdd/00-prompt-maestro.md)
+- **Constitución y restricciones:** [docs/sdd/constitution.md](./docs/sdd/constitution.md)
+- **Especificación funcional:** [docs/sdd/spec.md](./docs/sdd/spec.md)
+- **Sistema de diseño:** [docs/sdd/design-system.md](./docs/sdd/design-system.md)
+- **Plan técnico:** [docs/sdd/plan.md](./docs/sdd/plan.md)
+- **Lista de tareas:** [docs/sdd/tasks.md](./docs/sdd/tasks.md)
+
+---
+
+## 2. Skills obligatorias del proyecto
+1. **`impeccable`** ([.agent/skills/impeccable/SKILL.md](./.agent/skills/impeccable/SKILL.md))
+   - Rige la dirección artística, craft visual, modo `Persuade`, auditoría (`audit`, `critique`, `polish`) y verificación visual en navegador.
+   - Cargar `.agent/skills/impeccable/reference/craft-floor.md` antes de editar UI.
+2. **`modern-web-guidance`** ([.agents/skills/modern-web-guidance/SKILL.md](./.agents/skills/modern-web-guidance/SKILL.md))
+   - Consultar **primero** antes de implementar HTML/CSS o lógica cliente (accesibilidad WCAG AA, contraste, rendimiento LCP/INP/CLS, imágenes/vídeo, diseño responsive).
+
+---
+
+## 3. Stack y comandos
+- **Gestor de paquetes:** `pnpm` (obligatorio; no usar `npm` ni `yarn`).
+- **Stack:** React + **JavaScript puro (`.jsx` / `.js`, sin TypeScript)** + Vite + **CSS puro** (sin Tailwind CSS, Bootstrap ni frameworks CSS).
+- **Nota de estado actual:** Vite ya está inicializado en la raíz (`develop`). La limpieza de la plantilla TypeScript inicial hacia JavaScript puro forma parte de la Tarea `T1` en `docs/sdd/tasks.md`.
+
+| Comando | Acción |
 |---|---|
-| `pnpm dev` | Start Vite dev server with HMR |
-| `pnpm build` | Run TypeScript check then Vite build |
-| `pnpm lint` | Run ESLint on all `.ts`/`.tsx` files |
-| `pnpm preview` | Preview the production build |
+| `pnpm dev` | Inicia servidor de desarrollo Vite con HMR |
+| `pnpm build` | Compila el bundle de producción (`dist/`) |
+| `pnpm lint` | Ejecuta ESLint sobre el código fuente |
+| `pnpm preview` | Previsualiza el build de producción |
 
-## TypeScript
+---
 
-- `verbatimModuleSyntax: true` — imports/exports must be complete statements; partial imports will fail
-- `moduleResolution: bundler` with `moduleDetection: force` in `tsconfig.app.json`
-- `noUnusedLocals` and `noUnusedParameters` enabled — unused bindings cause errors
-- `types: ["vite/client"]` only — do not add other global types into `tsconfig.app.json`
-- `module: "esnext"` and `lib: ["ES2023", "DOM"]` — target modern runtimes
-
-## ESLint
-
-- Config in `eslint.config.js`: `js.configs.recommended` + `tseslint.configs.recommended` + `react-hooks` + `react-refresh`
-- Runs on `**/*.{ts,tsx}`; ignores `dist/`
-- `react-hooks` and `react-refresh` plugins are required for React function components
-
-## Project structure
-
-- `src/App.tsx` — main component with counter state and asset imports
-- `src/main.tsx` — React root render entry point
-- `src/assets/` — hero.png, react.svg, vite.svg (imported directly in App)
-- Build output goes to `dist/` (gitignored)
-
-## Development flow
-
-1. Run `pnpm dev` to start local dev with HMR
-2. Edit `.tsx`/`.ts` files — changes hot-reload instantly
-3. Run `pnpm build` to produce production artifacts in `dist/`
-4. Run `pnpm preview` to locally preview the build
-
-## Business and Product Context
-
-**Product:** Official landing page for Laura Novoa Music — professional violinist and singer specialized in luxury wedding services in Cartagena de Indias, Colombia.
-
-**Positioning:** Exclusive, sophisticated, and formal. The brand conveys elegance and distinction, in line with the high-end segment (luxury weddings).
-
-**Landing structure:**
-- Hero — First visual impression with brand value and main call to action
-- Biography — Artistic history and trajectory of Laura Novoa
-- Repertoire — selection of pieces and musical styles for events
-- Testimonials — social validation from previous couples and events
-- Contact form — simple and elegant data capture for follow-up
-
-**Primary conversion:** WhatsApp contact — preferred channel for quick and direct inquiries in the Colombian market.
-
-**Agent considerations:**
-- Tone must remain exclusive and formal across all texts
-- Multimedia assets (images, audio) must reflect luxury and geographical location
-- The form should be minimalist, requesting only essential information for WhatsApp contact
-- The Hero should clearly feature the WhatsApp number or "Request Quote" CTA
-
-## Common gotchas
-
-- Do not remove `verbatimModuleSyntax` from tsconfig — it enforces explicit import/export syntax that the bundler expects
-- Do not add `types` entries other than `vite/client` into `tsconfig.app.json` — they will conflict with the Vite plugin setup
-- `pnpm build` must succeed before `pnpm preview`; the two steps are ordered
+## 4. Reglas no negociables
+- **Autenticidad:** Nunca inventar precios, paquetes, duraciones, testimonios, clientes, estadísticas o venues no confirmados.
+- **Multimedia:** Mientras no existan las fotos/vídeos reales de Laura, usar contenedores editoriales proporcionados listos para reemplazo; nunca sustituir fotos reales por imágenes generadas sin aprobación explícita.
+- **Bilingüismo (ES / EN):** Todo texto visible, `aria-label`, `<title>`, `<html lang>` y mensaje prellenado de WhatsApp debe responder al selector de idioma.
+- **Conversión oficial:**
+  - WhatsApp: `https://wa.me/573006904590?text=<encoded>`
+  - Correo: `reservas@lauranovoamusic.com`
+  - Instagram: `https://www.instagram.com/lauranovoamusic/`
+  - Facebook: `https://www.facebook.com/p/Laura-Novoa-Violinista-100082767642595/`
+- **Validación:** Verificar siempre `pnpm build`, `pnpm lint` y revisión visual/consola en Playwright MCP (`desktop`, `tablet`, `mobile`).
