@@ -20,7 +20,7 @@ Antes de proponer cambios o escribir código, consulta la fuente de verdad del p
 1. **`impeccable`** ([.agent/skills/impeccable/SKILL.md](./.agent/skills/impeccable/SKILL.md))
    - Rige la dirección artística, craft visual, modo `Persuade`, auditoría (`audit`, `critique`, `polish`) y verificación visual en navegador.
    - Cargar `.agent/skills/impeccable/reference/craft-floor.md` antes de editar UI.
-2. **`modern-web-guidance`** ([.agents/skills/modern-web-guidance/SKILL.md](./.agents/skills/modern-web-guidance/SKILL.md))
+2. **`modern-web-guidance`** ([.agent/skills/modern-web-guidance/SKILL.md](./.agent/skills/modern-web-guidance/SKILL.md))
    - Consultar **primero** antes de implementar HTML/CSS o lógica cliente (accesibilidad WCAG AA, contraste, rendimiento LCP/INP/CLS, imágenes/vídeo, diseño responsive).
 
 ---

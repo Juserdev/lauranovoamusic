@@ -1,0 +1,217 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Skip to main content" [ref=e253] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e5]:
+      - link "Laura Novoa Music" [ref=e6] [cursor=pointer]:
+        - /url: "#main-content"
+      - navigation "Primary navigation" [ref=e254]:
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "Artist" [ref=e255] [cursor=pointer]:
+              - /url: "#trayectoria"
+          - listitem [ref=e11]:
+            - link "Moments" [ref=e256] [cursor=pointer]:
+              - /url: "#momentos"
+          - listitem [ref=e13]:
+            - link "Ensembles" [ref=e257] [cursor=pointer]:
+              - /url: "#servicios"
+          - listitem [ref=e15]:
+            - link "Gallery" [ref=e258] [cursor=pointer]:
+              - /url: "#galeria"
+          - listitem [ref=e17]:
+            - link "Contact" [ref=e259] [cursor=pointer]:
+              - /url: "#contacto"
+      - generic [ref=e19]:
+        - button "Switch language to Spanish" [active] [ref=e260] [cursor=pointer]:
+          - generic [ref=e21]: ES
+          - generic [aria-hidden] [ref=e22]: "|"
+          - generic [ref=e23]: EN
+        - link "Inquire on WhatsApp" [ref=e261] [cursor=pointer]:
+          - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20request%20information%20and%20availability%20for%20live%20music%20at%20my%20wedding%2Fevent.
+  - main [ref=e25]:
+    - generic [ref=e27]:
+      - heading "Live music that turns every moment of your wedding into a lasting memory" [level=1] [ref=e262]
+      - paragraph [ref=e30]: Violin, vocals, and chamber ensembles crafted to elevate the most meaningful celebrations on the Colombian Caribbean coast with elegance and personal artistry.
+      - generic [ref=e31]:
+        - link "Check availability" [ref=e263] [cursor=pointer]:
+          - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20request%20information%20and%20availability%20for%20live%20music%20at%20my%20wedding%2Fevent.
+        - link "Explore ensembles" [ref=e264] [cursor=pointer]:
+          - /url: "#servicios"
+      - generic [ref=e34]:
+        - paragraph [ref=e35]: Cartagena de Indias · Barranquilla
+        - paragraph [ref=e36]: Editorial space reserved for Laura Novoa lead photograph
+    - generic [ref=e38]:
+      - figure "Editorial space reserved for Laura Novoa portrait" [ref=e265]
+      - generic [ref=e45]:
+        - heading "Artistic sensitivity at the service of your story" [level=2] [ref=e266]
+        - paragraph [ref=e47]: Laura Novoa is a violinist and vocalist dedicated to shaping intimate, sophisticated musical atmospheres for weddings and special celebrations.
+        - paragraph [ref=e48]: Every celebration carries its own rhythm. From the quiet emotion of a seaside or Historic Center ceremony in Cartagena to the warmth of a candlelit dinner, her performance is designed to move guests naturally without overwhelming the room.
+        - paragraph [ref=e49]: She collaborates closely with couples, wedding planners, and venues to curate the repertoire and ensemble that best harmonize with the setting, acoustics, and emotion of the day.
+        - list [ref=e50]:
+          - listitem [ref=e51]: Bespoke repertoire curation tailored to each chapter of your wedding.
+          - listitem [ref=e52]: Live performance with violin, vocals, and acoustic chamber ensembles.
+          - listitem [ref=e53]: Dedicated support for destination weddings in Cartagena de Indias and events in Barranquilla.
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - heading "The soundtrack to every chapter" [level=2] [ref=e267]
+        - paragraph [ref=e58]: Live music shapes how time feels throughout a wedding, framing subtle and unforgettable transitions.
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - heading "Ceremony" [level=3] [ref=e268]
+          - paragraph [ref=e62]: Carefully chosen pieces for the processional, vows, and recessional, creating an atmosphere of intimacy and timeless beauty.
+        - listitem [ref=e63]:
+          - heading "Cocktail hour" [level=3] [ref=e269]
+          - paragraph [ref=e65]: Warm, contemporary melodies that enrich conversation while guests gather for the first toasts.
+        - listitem [ref=e66]:
+          - heading "Reception & dinner" [level=3] [ref=e270]
+          - paragraph [ref=e68]: Refined live accompaniment that brings depth and distinction to welcome moments and dinner at a balanced volume.
+        - listitem [ref=e69]:
+          - heading "First dance" [level=3] [ref=e271]
+          - paragraph [ref=e71]: An intimate live rendition of the song that tells your story, crafted for a genuine, unhurried moment.
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - heading "Five musical ensembles" [level=2] [ref=e272]
+        - paragraph [ref=e76]: Each formation brings a distinct scale, acoustic texture, and emotional presence. We guide you in choosing the ideal fit.
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - heading "Solo violin" [level=3] [ref=e273]
+          - generic [ref=e80]:
+            - paragraph [ref=e81]: Melodic purity and intimacy. The closest expression of the instrument for deeply symbolic moments.
+            - paragraph [ref=e82]:
+              - generic [ref=e83]: "Ideal for:"
+              - text: Intimate ceremonies, bridal entrances, and first dances.
+          - 'link "Inquire about this ensemble: Solo violin" [ref=e274] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20inquire%20about%20availability%20and%20details%20for%20the%20Solo%20violin%20ensemble%20for%20my%20wedding%2Fevent.
+            - text: Inquire about this ensemble
+        - listitem [ref=e86]:
+          - heading "Violin & vocals" [level=3] [ref=e275]
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: A dialogue between vocal warmth and lyrical violin. Expressive, personal, and deeply moving.
+            - paragraph [ref=e90]:
+              - generic [ref=e91]: "Ideal for:"
+              - text: Personalized ceremonies, vows, and signature reception moments.
+          - 'link "Inquire about this ensemble: Violin & vocals" [ref=e276] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20inquire%20about%20availability%20and%20details%20for%20the%20Violin%20%26%20vocals%20ensemble%20for%20my%20wedding%2Fevent.
+            - text: Inquire about this ensemble
+        - listitem [ref=e94]:
+          - heading "Violin, piano & vocals" [level=3] [ref=e277]
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Harmonic richness and refined stage presence. A versatile trio that fills expansive spaces with grace.
+            - paragraph [ref=e98]:
+              - generic [ref=e99]: "Ideal for:"
+              - text: Full ceremonies, grand receptions, and gala dinners.
+          - 'link "Inquire about this ensemble: Violin, piano & vocals" [ref=e278] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20inquire%20about%20availability%20and%20details%20for%20the%20Violin%2C%20piano%20%26%20vocals%20ensemble%20for%20my%20wedding%2Fevent.
+            - text: Inquire about this ensemble
+        - listitem [ref=e102]:
+          - heading "Violin & cello" [level=3] [ref=e279]
+          - generic [ref=e104]:
+            - paragraph [ref=e105]: A timeless string duo. The depth of the cello and brightness of the violin create a noble, romantic mood.
+            - paragraph [ref=e106]:
+              - generic [ref=e107]: "Ideal for:"
+              - text: Classic ceremonies, colonial courtyards, and open-air cocktail hours.
+          - 'link "Inquire about this ensemble: Violin & cello" [ref=e280] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20inquire%20about%20availability%20and%20details%20for%20the%20Violin%20%26%20cello%20ensemble%20for%20my%20wedding%2Fevent.
+            - text: Inquire about this ensemble
+        - listitem [ref=e110]:
+          - heading "Violin & piano" [level=3] [ref=e281]
+          - generic [ref=e112]:
+            - paragraph [ref=e113]: Balance, romanticism, and instrumental subtlety moving effortlessly from classical works to contemporary arrangements.
+            - paragraph [ref=e114]:
+              - generic [ref=e115]: "Ideal for:"
+              - text: Ceremonies, cocktail hours, and elegant dinners.
+          - 'link "Inquire about this ensemble: Violin & piano" [ref=e282] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20inquire%20about%20availability%20and%20details%20for%20the%20Violin%20%26%20piano%20ensemble%20for%20my%20wedding%2Fevent.
+            - text: Inquire about this ensemble
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - heading "Moments in performance" [level=2] [ref=e283]
+        - paragraph [ref=e122]: Curated editorial frames prepared for authentic photography and live performance footage.
+      - generic [ref=e123]:
+        - figure [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e130]: Live ceremony
+            - paragraph [ref=e131]: Space reserved for vertical performance photograph
+        - figure [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e138]: Chamber ensemble
+            - paragraph [ref=e139]: Space reserved for horizontal reception photograph
+        - figure [ref=e140]:
+          - generic [ref=e141]:
+            - generic [ref=e146]: Performance reel
+            - paragraph [ref=e147]: Space reserved for live performance video clip
+        - figure [ref=e148]:
+          - generic [ref=e149]:
+            - generic [ref=e154]: Violin & vocals
+            - paragraph [ref=e155]: Space reserved for artistic detail photograph
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - heading "Words from our couples" [level=2] [ref=e284]
+        - paragraph [ref=e160]: Space reserved exclusively for verified testimonials from couples, wedding planners, and hosts.
+      - generic [ref=e161]:
+        - article [ref=e162]:
+          - generic [ref=e163]:
+            - generic [aria-hidden] [ref=e164]: “
+            - blockquote [ref=e165]: Space reserved for a verified couple review describing the live music during their ceremony and reception.
+          - generic [ref=e166]:
+            - img "Space reserved for couple photograph" [ref=e285]
+            - generic [ref=e171]:
+              - paragraph [ref=e172]: Couple name · Coming soon
+              - paragraph [ref=e173]: Wedding in Cartagena de Indias
+        - article [ref=e174]:
+          - generic [ref=e175]:
+            - generic [aria-hidden] [ref=e176]: “
+            - blockquote [ref=e177]: Space reserved for a verified testimonial from a wedding planner or event partner on the artistic experience.
+          - generic [ref=e178]:
+            - img "Space reserved for wedding planner photograph" [ref=e286]
+            - generic [ref=e183]:
+              - paragraph [ref=e184]: Wedding planner · Coming soon
+              - paragraph [ref=e185]: Destination wedding planning
+        - article [ref=e186]:
+          - generic [ref=e187]:
+            - generic [aria-hidden] [ref=e188]: “
+            - blockquote [ref=e189]: Space reserved to share a genuine reflection from another couple who entrusted their celebration to Laura Novoa Music.
+          - generic [ref=e190]:
+            - img "Space reserved for couple photograph" [ref=e287]
+            - generic [ref=e195]:
+              - paragraph [ref=e196]: Couple name · Coming soon
+              - paragraph [ref=e197]: Wedding in Barranquilla / Cartagena
+      - link "Let’s talk about your wedding" [ref=e288] [cursor=pointer]:
+        - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20talk%20with%20you%20about%20live%20music%20for%20our%20wedding.
+    - generic [ref=e201]:
+      - heading "Let’s compose the musical atmosphere of your celebration" [level=2] [ref=e289]
+      - paragraph [ref=e203]: Share your date, venue in Cartagena de Indias or Barranquilla, and the moments you envision with live music. We will guide you personally.
+      - generic [ref=e204]:
+        - link "Message on WhatsApp" [ref=e290] [cursor=pointer]:
+          - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20request%20information%20and%20a%20quote%20for%20live%20music%20at%20my%20wedding%2Fevent.
+        - link "Send an email" [ref=e291] [cursor=pointer]:
+          - /url: mailto:reservas@lauranovoamusic.com
+  - contentinfo [ref=e215]:
+    - generic [ref=e216]:
+      - generic [ref=e217]:
+        - generic [ref=e218]:
+          - paragraph [ref=e219]: Laura Novoa Music
+          - paragraph [ref=e220]: Live violin, vocal, and chamber ensemble music for weddings and special celebrations.
+          - paragraph [ref=e221]:
+            - generic [ref=e222]: "Coverage:"
+            - text: Cartagena de Indias (primary) & Barranquilla, Colombia
+        - generic [ref=e223]:
+          - heading "Direct contact" [level=2] [ref=e292]
+          - list [ref=e225]:
+            - listitem [ref=e226]:
+              - link "+57 300 690 4590" [ref=e227] [cursor=pointer]:
+                - /url: https://wa.me/573006904590?text=Hello%20Laura%2C%20I%20would%20like%20to%20request%20information%20and%20a%20quote%20for%20live%20music%20at%20my%20wedding%2Fevent.
+            - listitem [ref=e232]:
+              - link "reservas@lauranovoamusic.com" [ref=e233] [cursor=pointer]:
+                - /url: mailto:reservas@lauranovoamusic.com
+        - generic [ref=e238]:
+          - heading "Social media" [level=2] [ref=e293]
+          - list [ref=e240]:
+            - listitem [ref=e241]:
+              - link "Instagram — Laura Novoa Music" [ref=e242] [cursor=pointer]:
+                - /url: https://www.instagram.com/lauranovoamusic/
+            - listitem [ref=e247]:
+              - link "Facebook — Laura Novoa Violinista" [ref=e248] [cursor=pointer]:
+                - /url: https://www.facebook.com/p/Laura-Novoa-Violinista-100082767642595/
+      - paragraph [ref=e252]: © Laura Novoa Music. All rights reserved.

@@ -1,0 +1,124 @@
+.trajectory-section {
+  padding-block: var(--section-space);
+  border-bottom: 1px solid var(--border-subtle-light);
+}
+
+.trajectory-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 5rem);
+}
+
+.trajectory-media {
+  width: 100%;
+  max-inline-size: 26rem;
+  margin-inline: auto;
+}
+
+.trajectory-frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem 2.25rem;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(240, 223, 184, 0.35), var(--color-ivory-100) 75%);
+  border: 1px solid rgba(196, 154, 72, 0.48);
+  border-radius: var(--radius-arch);
+  box-shadow: var(--glow-gold-frame);
+}
+
+.trajectory-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0.75rem;
+  border: 1px solid rgba(196, 154, 72, 0.32);
+  border-radius: var(--radius-arch);
+  pointer-events: none;
+}
+
+.trajectory-frame-emblem {
+  color: var(--color-bronze-700);
+  margin-bottom: 1.25rem;
+  opacity: 0.85;
+}
+
+.trajectory-frame-caption {
+  max-inline-size: 24ch;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-ink-dark-muted);
+}
+
+.trajectory-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.trajectory-heading {
+  font-size: var(--text-h2);
+  font-weight: 300;
+  color: var(--color-ink-dark);
+  max-inline-size: 20ch;
+}
+
+.trajectory-lead {
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: var(--color-ink-dark);
+  font-weight: 500;
+}
+
+.trajectory-paragraph {
+  color: var(--color-ink-dark-muted);
+  line-height: 1.75;
+}
+
+.trajectory-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle-light);
+}
+
+.trajectory-highlight-item {
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--color-ink-dark);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.trajectory-highlight-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 0.65rem;
+  height: 1px;
+  background-color: var(--color-bronze-700);
+}
+
+@media (min-width: 60rem) {
+  .trajectory-grid {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .trajectory-media {
+    margin-inline: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .trajectory-frame {
+    border-color: CanvasText;
+  }
+}

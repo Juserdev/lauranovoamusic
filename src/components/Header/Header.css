@@ -1,0 +1,208 @@
+.site-header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(36, 28, 22, 0.62);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(240, 223, 184, 0.28);
+  color: var(--color-ink-light);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-block-size: 4.75rem;
+}
+
+.header-brand {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.15rem + 0.65vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--color-champagne-200);
+  white-space: nowrap;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.header-brand:hover {
+  color: var(--color-ink-light);
+}
+
+.header-desktop-nav {
+  display: none;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.header-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.header-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.5rem;
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--color-ink-light-muted);
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.header-nav-link::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0.2rem;
+  height: 1px;
+  background-color: var(--color-champagne-400);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--duration-base) var(--ease-editorial);
+}
+
+.header-nav-link:hover {
+  color: var(--color-ink-light);
+}
+
+.header-nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-block-size: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border-subtle-dark);
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-ink-light-muted);
+  transition:
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial);
+}
+
+.lang-toggle:hover {
+  border-color: var(--color-champagne-400);
+  color: var(--color-ink-light);
+}
+
+.lang-option {
+  padding-bottom: 1px;
+  border-bottom: 1.5px solid transparent;
+}
+
+.lang-option.is-active {
+  color: var(--color-champagne-300);
+  font-weight: 600;
+  border-bottom-color: var(--color-champagne-400);
+}
+
+.lang-divider {
+  opacity: 0.45;
+}
+
+.header-cta {
+  display: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  min-inline-size: 2.75rem;
+  border: 1px solid var(--border-subtle-dark);
+  border-radius: var(--radius-editorial);
+  color: var(--color-ink-light);
+  transition:
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial);
+}
+
+.menu-toggle:hover {
+  border-color: var(--color-champagne-400);
+  color: var(--color-champagne-300);
+}
+
+/* Drawer móvil */
+.mobile-drawer {
+  border-top: 1px solid var(--border-subtle-dark);
+  background-color: var(--color-obsidian-950);
+  padding-block: 1.5rem 2rem;
+}
+
+.mobile-drawer[hidden] {
+  display: none;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-block: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-ink-light);
+  border-bottom: 1px solid rgba(214, 185, 130, 0.12);
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.mobile-nav-link:hover {
+  color: var(--color-champagne-300);
+}
+
+.mobile-cta {
+  width: 100%;
+}
+
+@media (min-width: 60rem) {
+  .header-desktop-nav {
+    display: flex;
+  }
+
+  .header-cta {
+    display: inline-flex;
+    min-block-size: 2.5rem;
+    padding: 0.5rem 1.25rem;
+  }
+
+  .menu-toggle,
+  .mobile-drawer {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .site-header {
+    background-color: Canvas;
+    border-bottom-color: CanvasText;
+  }
+
+  .lang-option.is-active {
+    border-bottom-color: Highlight;
+  }
+}

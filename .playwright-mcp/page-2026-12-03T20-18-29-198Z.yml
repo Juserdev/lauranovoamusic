@@ -1,0 +1,221 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "Saltar al contenido principal" [ref=e294] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e5]:
+      - link "Laura Novoa Music" [ref=e6] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e19]:
+        - button "Cambiar idioma a inglés" [ref=e301] [cursor=pointer]:
+          - generic [ref=e21]: ES
+          - generic [aria-hidden] [ref=e22]: "|"
+          - generic [ref=e23]: EN
+        - button "Cerrar menú de navegación" [expanded] [active] [ref=e335] [cursor=pointer]
+    - navigation "Navegación principal" [ref=e340]:
+      - list [ref=e341]:
+        - listitem [ref=e342]:
+          - link "Trayectoria" [ref=e343] [cursor=pointer]:
+            - /url: "#trayectoria"
+        - listitem [ref=e344]:
+          - link "Momentos" [ref=e345] [cursor=pointer]:
+            - /url: "#momentos"
+        - listitem [ref=e346]:
+          - link "Formaciones" [ref=e347] [cursor=pointer]:
+            - /url: "#servicios"
+        - listitem [ref=e348]:
+          - link "Galería" [ref=e349] [cursor=pointer]:
+            - /url: "#galeria"
+        - listitem [ref=e350]:
+          - link "Contacto" [ref=e351] [cursor=pointer]:
+            - /url: "#contacto"
+      - link "Cotizar por WhatsApp" [ref=e352] [cursor=pointer]:
+        - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20disponibilidad%20para%20la%20m%C3%BAsica%20en%20vivo%20de%20mi%20boda%2Fevento.
+  - main [ref=e25]:
+    - generic [ref=e27]:
+      - heading "La música en vivo que convierte cada instante de tu boda en un recuerdo eterno" [level=1] [ref=e303]
+      - paragraph [ref=e30]: Violín, voz y ensambles de cámara pensados para acompañar con elegancia, sensibilidad y sello personal las celebraciones más memorables del Caribe colombiano.
+      - generic [ref=e31]:
+        - link "Solicitar disponibilidad" [ref=e304] [cursor=pointer]:
+          - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20disponibilidad%20para%20la%20m%C3%BAsica%20en%20vivo%20de%20mi%20boda%2Fevento.
+        - link "Explorar formaciones" [ref=e305] [cursor=pointer]:
+          - /url: "#servicios"
+      - generic [ref=e34]:
+        - paragraph [ref=e35]: Cartagena de Indias · Barranquilla
+        - paragraph [ref=e36]: Espacio editorial reservado para fotografía principal de Laura Novoa
+    - generic [ref=e38]:
+      - figure "Espacio reservado para retrato editorial de Laura Novoa" [ref=e306]
+      - generic [ref=e45]:
+        - heading "Sensibilidad artística al servicio de tu historia" [level=2] [ref=e307]
+        - paragraph [ref=e47]: Laura Novoa es violinista y cantante dedicada a diseñar atmósferas musicales íntimas y sofisticadas para bodas y eventos especiales.
+        - paragraph [ref=e48]: Cada celebración tiene un pulso propio. Desde la solemnidad de una ceremonia frente al mar o en el Centro Histórico de Cartagena, hasta la calidez de una cena bajo las luces, su interpretación busca emocionar sin invadir y elevar cada momento con naturalidad.
+        - paragraph [ref=e49]: Trabaja de la mano con parejas, wedding planners y venues para curar el repertorio y la formación musical que mejor dialoga con el estilo, la acústica y la emoción de cada encuentro.
+        - list [ref=e50]:
+          - listitem [ref=e51]: Curaduría de repertorio personalizada según cada momento de la boda.
+          - listitem [ref=e52]: Interpretación en vivo con violín, voz y ensambles acústicos de cámara.
+          - listitem [ref=e53]: Atención directa para bodas destino en Cartagena de Indias y celebraciones en Barranquilla.
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - heading "La banda sonora de cada capítulo" [level=2] [ref=e308]
+        - paragraph [ref=e58]: La música en vivo transforma la percepción del tiempo durante una boda, marcando transiciones sutiles y memorables.
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - heading "Ceremonia" [level=3] [ref=e309]
+          - paragraph [ref=e62]: Piezas seleccionadas para la entrada, los votos y la salida, creando un clima de recogimiento, emoción y belleza atemporal.
+        - listitem [ref=e63]:
+          - heading "Cóctel" [level=3] [ref=e310]
+          - paragraph [ref=e65]: Melodías cálidas y contemporáneas que envuelven la conversación mientras los invitados disfrutan los primeros brindis.
+        - listitem [ref=e66]:
+          - heading "Recepción y cena" [level=3] [ref=e311]
+          - paragraph [ref=e68]: Acompañamiento elegante que aporta textura y distinción durante la bienvenida y la cena, manteniendo un volumen equilibrado.
+        - listitem [ref=e69]:
+          - heading "Primer baile" [level=3] [ref=e312]
+          - paragraph [ref=e71]: Una interpretación íntima en vivo de la canción que simboliza su historia, pensada para vivir ese instante sin artificios.
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - heading "Cinco formaciones musicales" [level=2] [ref=e313]
+        - paragraph [ref=e76]: Cada formato responde a una escala, acústica y emoción distinta. Conversamos contigo para recomendar la combinación ideal.
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - heading "Violín solo" [level=3] [ref=e314]
+          - generic [ref=e80]:
+            - paragraph [ref=e81]: Pureza melódica e intimidad. La expresión más cercana del instrumento para instantes cargados de simbolismo.
+            - paragraph [ref=e82]:
+              - generic [ref=e83]: "Ideal para:"
+              - text: Ceremonias íntimas, entradas nupciales y primer baile.
+          - 'link "Consultar esta formación: Violín solo" [ref=e315] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20interesa%20consultar%20disponibilidad%20y%20detalles%20de%20la%20formaci%C3%B3n%20Viol%C3%ADn%20solo%20para%20mi%20boda%2Fevento.
+            - text: Consultar esta formación
+        - listitem [ref=e86]:
+          - heading "Violín y voz" [level=3] [ref=e316]
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: El diálogo entre la calidez vocal y el lirismo del violín. Cercano, expresivo y profundamente emotivo.
+            - paragraph [ref=e90]:
+              - generic [ref=e91]: "Ideal para:"
+              - text: Ceremonias personalizadas, votos y momentos centrales de la recepción.
+          - 'link "Consultar esta formación: Violín y voz" [ref=e317] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20interesa%20consultar%20disponibilidad%20y%20detalles%20de%20la%20formaci%C3%B3n%20Viol%C3%ADn%20y%20voz%20para%20mi%20boda%2Fevento.
+            - text: Consultar esta formación
+        - listitem [ref=e94]:
+          - heading "Violín, piano y voz" [level=3] [ref=e318]
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Riqueza armónica y presencia escénica refinada. Un formato versátil que llena espacios amplios con elegancia.
+            - paragraph [ref=e98]:
+              - generic [ref=e99]: "Ideal para:"
+              - text: Ceremonias principales, recepciones de gran formato y cenas de gala.
+          - 'link "Consultar esta formación: Violín, piano y voz" [ref=e319] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20interesa%20consultar%20disponibilidad%20y%20detalles%20de%20la%20formaci%C3%B3n%20Viol%C3%ADn%2C%20piano%20y%20voz%20para%20mi%20boda%2Fevento.
+            - text: Consultar esta formación
+        - listitem [ref=e102]:
+          - heading "Violín y chelo" [level=3] [ref=e320]
+          - generic [ref=e104]:
+            - paragraph [ref=e105]: Dúo de cuerdas clásico y atemporal. La profundidad del chelo y el brillo del violín crean una atmósfera noble.
+            - paragraph [ref=e106]:
+              - generic [ref=e107]: "Ideal para:"
+              - text: Ceremonias tradicionales, patios coloniales y cócteles al aire libre.
+          - 'link "Consultar esta formación: Violín y chelo" [ref=e321] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20interesa%20consultar%20disponibilidad%20y%20detalles%20de%20la%20formaci%C3%B3n%20Viol%C3%ADn%20y%20chelo%20para%20mi%20boda%2Fevento.
+            - text: Consultar esta formación
+        - listitem [ref=e110]:
+          - heading "Violín y piano" [level=3] [ref=e322]
+          - generic [ref=e112]:
+            - paragraph [ref=e113]: Equilibrio, romanticismo y sutileza instrumental para transitar desde piezas clásicas hasta arreglos contemporáneos.
+            - paragraph [ref=e114]:
+              - generic [ref=e115]: "Ideal para:"
+              - text: Ceremonia, cóctel y cena elegante.
+          - 'link "Consultar esta formación: Violín y piano" [ref=e323] [cursor=pointer]':
+            - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20interesa%20consultar%20disponibilidad%20y%20detalles%20de%20la%20formaci%C3%B3n%20Viol%C3%ADn%20y%20piano%20para%20mi%20boda%2Fevento.
+            - text: Consultar esta formación
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - heading "Instantes en escena" [level=2] [ref=e324]
+        - paragraph [ref=e122]: Espacios preparados para presentar fotografías y registros audiovisuales auténticos de actuaciones en vivo.
+      - generic [ref=e123]:
+        - figure [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e130]: Ceremonia en vivo
+            - paragraph [ref=e131]: Espacio reservado para fotografía vertical de actuación
+        - figure [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e138]: Ensamble de cámara
+            - paragraph [ref=e139]: Espacio reservado para fotografía horizontal en recepción
+        - figure [ref=e140]:
+          - generic [ref=e141]:
+            - generic [ref=e146]: Registro audiovisual
+            - paragraph [ref=e147]: Espacio reservado para vídeo de interpretación en vivo
+        - figure [ref=e148]:
+          - generic [ref=e149]:
+            - generic [ref=e154]: Violín y voz
+            - paragraph [ref=e155]: Espacio reservado para fotografía de detalle artístico
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - heading "Voces de quienes ya vivieron la música" [level=2] [ref=e325]
+        - paragraph [ref=e160]: Espacio reservado exclusivamente para testimonios reales y verificados de parejas, wedding planners y anfitriones.
+      - generic [ref=e161]:
+        - article [ref=e162]:
+          - generic [ref=e163]:
+            - generic [aria-hidden] [ref=e164]: “
+            - blockquote [ref=e165]: Espacio reservado para la reseña verificada de una pareja sobre la música en vivo durante su ceremonia y recepción.
+          - generic [ref=e166]:
+            - img "Espacio reservado para fotografía de pareja" [ref=e326]
+            - generic [ref=e171]:
+              - paragraph [ref=e172]: Nombre de la pareja · Próximamente
+              - paragraph [ref=e173]: Boda en Cartagena de Indias
+        - article [ref=e174]:
+          - generic [ref=e175]:
+            - generic [aria-hidden] [ref=e176]: “
+            - blockquote [ref=e177]: Espacio reservado para testimonio real de wedding planner o aliado de eventos sobre la experiencia artística.
+          - generic [ref=e178]:
+            - img "Espacio reservado para fotografía de wedding planner" [ref=e327]
+            - generic [ref=e183]:
+              - paragraph [ref=e184]: Wedding planner · Próximamente
+              - paragraph [ref=e185]: Organización de bodas destino
+        - article [ref=e186]:
+          - generic [ref=e187]:
+            - generic [aria-hidden] [ref=e188]: “
+            - blockquote [ref=e189]: Espacio reservado para compartir el recuerdo real de otra pareja que confió su celebración a Laura Novoa Music.
+          - generic [ref=e190]:
+            - img "Espacio reservado para fotografía de pareja" [ref=e328]
+            - generic [ref=e195]:
+              - paragraph [ref=e196]: Nombre de la pareja · Próximamente
+              - paragraph [ref=e197]: Boda en Barranquilla / Cartagena
+      - link "Conversemos sobre tu boda" [ref=e329] [cursor=pointer]:
+        - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20conversar%20contigo%20sobre%20la%20m%C3%BAsica%20en%20vivo%20para%20nuestra%20boda.
+    - generic [ref=e201]:
+      - heading "Diseñemos la atmósfera musical de tu celebración" [level=2] [ref=e330]
+      - paragraph [ref=e203]: Cuéntanos la fecha, el lugar en Cartagena de Indias o Barranquilla y los momentos que sueñas acompañar con música en vivo. Te orientaremos personalmente.
+      - generic [ref=e204]:
+        - link "Escribir por WhatsApp" [ref=e331] [cursor=pointer]:
+          - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20para%20la%20m%C3%BAsica%20en%20vivo%20de%20mi%20boda%2Fevento.
+        - link "Enviar un correo" [ref=e332] [cursor=pointer]:
+          - /url: mailto:reservas@lauranovoamusic.com
+  - contentinfo [ref=e215]:
+    - generic [ref=e216]:
+      - generic [ref=e217]:
+        - generic [ref=e218]:
+          - paragraph [ref=e219]: Laura Novoa Music
+          - paragraph [ref=e220]: Música en vivo con violín, voz y ensambles de cámara para bodas y eventos especiales.
+          - paragraph [ref=e221]:
+            - generic [ref=e222]: "Cobertura:"
+            - text: Cartagena de Indias (principal) y Barranquilla, Colombia
+        - generic [ref=e223]:
+          - heading "Contacto directo" [level=2] [ref=e333]
+          - list [ref=e225]:
+            - listitem [ref=e226]:
+              - link "+57 300 690 4590" [ref=e227] [cursor=pointer]:
+                - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20para%20la%20m%C3%BAsica%20en%20vivo%20de%20mi%20boda%2Fevento.
+            - listitem [ref=e232]:
+              - link "reservas@lauranovoamusic.com" [ref=e233] [cursor=pointer]:
+                - /url: mailto:reservas@lauranovoamusic.com
+        - generic [ref=e238]:
+          - heading "Redes sociales" [level=2] [ref=e334]
+          - list [ref=e240]:
+            - listitem [ref=e241]:
+              - link "Instagram — Laura Novoa Music" [ref=e242] [cursor=pointer]:
+                - /url: https://www.instagram.com/lauranovoamusic/
+            - listitem [ref=e247]:
+              - link "Facebook — Laura Novoa Violinista" [ref=e248] [cursor=pointer]:
+                - /url: https://www.facebook.com/p/Laura-Novoa-Violinista-100082767642595/
+      - paragraph [ref=e252]: © Laura Novoa Music. Todos los derechos reservados.
+  - link "Cotizar por WhatsApp" [ref=e353] [cursor=pointer]:
+    - /url: https://wa.me/573006904590?text=Hola%20Laura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20para%20la%20m%C3%BAsica%20en%20vivo%20de%20mi%20boda%2Fevento.
+    - generic [ref=e357]: WhatsApp
