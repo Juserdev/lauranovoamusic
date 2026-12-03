@@ -1,6 +1,6 @@
 import type { Imgs } from "./imgs.types"
 
-export type ICONS = Imgs['whatsapp'] | Imgs['mail'] | Imgs['logo']
+export type ICONS = Imgs['whatsapp'] | Imgs['mail'] | Imgs['logo'] | Imgs['instagram'] | Imgs['facebook']
 
 export interface Cbc_Config {
   cc: {
@@ -50,4 +50,32 @@ export interface Btns_Config {
     class: string
     text: string
   }
+}
+
+export interface Social_Link_Config {
+  a: {
+    class: {
+      common: string
+      specific: string
+    }
+    href: string
+    target: string
+    rel: string
+    ariaLabel: string
+  }
+  icon: {
+    class: {
+      common: string
+      specific: string
+    }
+    src: ICONS
+    alt: string
+  }
+}
+
+export interface Social_Config {
+  container: {
+    class: string
+  }
+  links: readonly Social_Link_Config[]
 }
