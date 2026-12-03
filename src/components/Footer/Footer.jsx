@@ -1,3 +1,4 @@
+import logoImg from '../../assets/images/logo.webp'
 import { useLanguage } from '../../context/LanguageContext.jsx'
 import { buildWhatsAppUrl, CONTACT_INFO } from '../../data/contact.js'
 import {
@@ -17,7 +18,14 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand-col">
-            <p className="footer-brand">{t.footer.brand}</p>
+            <img
+              src={logoImg}
+              alt={t.footer.brand}
+              width={400}
+              height={282}
+              loading="lazy"
+              className="footer-logo"
+            />
             <p className="footer-tagline">{t.footer.tagline}</p>
             <p className="footer-coverage">
               <span className="footer-coverage-label">{t.footer.coverageLabel}:</span>

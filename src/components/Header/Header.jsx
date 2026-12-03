@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import logoImg from '../../assets/images/logo.webp'
 import { useLanguage } from '../../context/LanguageContext.jsx'
 import { buildWhatsAppUrl } from '../../data/contact.js'
 import './Header.css'
@@ -33,7 +34,13 @@ export function Header() {
 
       <div className="container header-inner">
         <a href="#main-content" className="header-brand">
-          {t.nav.brand}
+          <img
+            src={logoImg}
+            alt={t.nav.brand}
+            width={400}
+            height={282}
+            className="header-logo"
+          />
         </a>
 
         <nav className="header-desktop-nav" aria-label={t.a11y.navLabel}>

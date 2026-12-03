@@ -1,3 +1,4 @@
+import heroBg from '../../assets/images/hero.webp'
 import { useLanguage } from '../../context/LanguageContext.jsx'
 import { buildWhatsAppUrl } from '../../data/contact.js'
 import './Hero.css'
@@ -8,6 +9,18 @@ export function Hero() {
 
   return (
     <section id="hero" className="hero-section">
+      <img
+        src={heroBg}
+        alt=""
+        width={1376}
+        height={768}
+        fetchPriority="high"
+        loading="eager"
+        className="hero-bg-image"
+        aria-hidden="true"
+      />
+      <div className="hero-scrim" aria-hidden="true" />
+
       <div className="container hero-content">
         <h1 className="hero-title">{t.hero.title}</h1>
         <span className="hero-hairline" aria-hidden="true" />
@@ -27,10 +40,7 @@ export function Hero() {
           </a>
         </div>
 
-        <div className="hero-meta">
-          <p className="hero-location">{t.hero.location}</p>
-          <p className="hero-media-note">{t.hero.mediaPlaceholderLabel}</p>
-        </div>
+        <p className="hero-location">{t.hero.location}</p>
       </div>
     </section>
   )
