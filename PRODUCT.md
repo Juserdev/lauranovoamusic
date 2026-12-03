@@ -51,7 +51,7 @@ Bespoke, artist-centered live wedding music led by Laura Novoa (violinist and si
 
 ## Brand Commitments
 
-- **Visual direction:** Contemporary editorial luxury in golden tones—**champagne gold** as a restrained protagonist accent paired with **ivory**, **deep obsidian black**, and warm neutrals; generous negative space, editorial serif display typography paired with legible sans-serif body text, and subtle motion without strident gradients or excessive metallic effects.
+- **Visual direction:** Feminine, slender, romantic, and glamorous luxury editorial design in golden tones—predominantly luminous **pearl ivory, warm cream, and soft champagne-sand** surfaces, using **warm soft espresso** (never harsh corporate black) for atmospheric depth in the Full-Bleed Hero and Footer; luminous champagne gold as protagonist in buttons, 1px hairlines, soft arches/curves, and slender light-weight serif display typography (300/400 + italics).
 - **Voice & tone:** Exclusive, sophisticated, warm, and formal in both Spanish and English.
 
 ## Evidence on Hand

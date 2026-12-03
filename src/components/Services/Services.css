@@ -1,0 +1,112 @@
+.services-section {
+  padding-block: var(--section-space);
+  background:
+    radial-gradient(circle at 86% 14%, rgba(240, 223, 184, 0.48), transparent 48%),
+    var(--color-ivory-100);
+  color: var(--color-ink-dark);
+  border-bottom: 1px solid var(--border-subtle-light);
+}
+
+.services-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.services-heading {
+  font-size: var(--text-h2);
+  font-weight: 300;
+  color: var(--color-ink-dark);
+  max-inline-size: 20ch;
+}
+
+.services-intro {
+  font-size: var(--text-lead);
+  color: var(--color-ink-dark-muted);
+  line-height: 1.65;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem 2.5rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background-color: var(--color-pearl-50);
+  border: 1px solid rgba(196, 154, 72, 0.3);
+  border-radius: var(--radius-editorial);
+  box-shadow: 0 8px 24px rgba(36, 28, 22, 0.04);
+  transition:
+    border-color var(--duration-base) var(--ease-editorial),
+    box-shadow var(--duration-base) var(--ease-editorial),
+    transform var(--duration-base) var(--ease-editorial);
+}
+
+.service-row:hover {
+  border-color: var(--color-champagne-500);
+  box-shadow: var(--glow-gold-frame);
+  transform: translateY(-2px);
+}
+
+.service-name {
+  font-size: var(--text-h3);
+  font-style: italic;
+  color: var(--color-bronze-700);
+  font-weight: 400;
+}
+
+.service-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.service-atmosphere {
+  color: var(--color-ink-dark);
+  line-height: 1.65;
+  max-inline-size: 54ch;
+}
+
+.service-ideal {
+  font-size: var(--text-sm);
+  color: var(--color-ink-dark-muted);
+  line-height: 1.6;
+}
+
+.service-ideal-label {
+  color: var(--color-bronze-700);
+  font-weight: 600;
+  margin-inline-end: 0.4rem;
+}
+
+.service-action {
+  display: flex;
+  align-items: center;
+}
+
+.service-cta {
+  white-space: nowrap;
+}
+
+@media (min-width: 60rem) {
+  .service-row {
+    grid-template-columns: minmax(14rem, 1.05fr) 1.65fr auto;
+    align-items: center;
+  }
+
+  .service-action {
+    justify-content: flex-end;
+  }
+}
+
+@media (forced-colors: active) {
+  .service-row {
+    border-color: CanvasText;
+  }
+}

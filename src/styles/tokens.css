@@ -1,0 +1,65 @@
+:root {
+  /* Superficies luminosas y románticas (Predominantes) */
+  --color-pearl-50: #fdfbf7;
+  --color-ivory-50: #faf5ec;
+  --color-ivory-100: #f5ecde;
+  --color-ivory-200: #eadbc3;
+
+  /* Superficies oscuras cálidas (Espresso suave, sin negro duro) */
+  --color-obsidian-950: #241c16;
+  --color-obsidian-900: #2f251d;
+  --color-obsidian-800: #3d3026;
+
+  /* Acentos dorados luminosos */
+  --color-champagne-100: #fbf3e2;
+  --color-champagne-200: #f0dfb8;
+  --color-champagne-300: #e3c88e;
+  --color-champagne-400: #d4af63;
+  --color-champagne-500: #c49a48;
+  --color-gold-600: #9f7934;
+  --color-bronze-700: #7a5921;
+
+  /* Degradados y halos dorados delicados */
+  --gradient-gold-satin: linear-gradient(125deg, #c9a252 0%, #f1dfb4 48%, #cfa857 100%);
+  --gradient-gold-hairline: linear-gradient(90deg, transparent 0%, rgba(196, 154, 72, 0.6) 50%, transparent 100%);
+  --glow-gold-soft: 0 8px 28px rgba(196, 154, 72, 0.24);
+  --glow-gold-frame: 0 18px 44px rgba(36, 28, 22, 0.14), 0 0 24px rgba(212, 175, 99, 0.14);
+
+  /* Tintas de texto */
+  --color-ink-light: #fdfbf7;
+  --color-ink-light-muted: #ebdfd0;
+  --color-ink-dark: #241c16;
+  --color-ink-dark-muted: #57483b;
+
+  /* Bordes y foco */
+  --border-subtle-dark: rgba(240, 223, 184, 0.34);
+  --border-subtle-light: rgba(159, 121, 52, 0.28);
+  --focus-ring: #e3c88e;
+
+  /* Tipografía editorial esbelta */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Escala tipográfica fluida (máximo <= 2.5x mínimo para zoom WCAG 1.4.4) */
+  --text-hero: clamp(2.35rem, 1.5rem + 3.4vw, 4.75rem);
+  --text-h2: clamp(1.85rem, 1.3rem + 2.1vw, 3.15rem);
+  --text-h3: clamp(1.3rem, 1.1rem + 0.8vw, 1.8rem);
+  --text-lead: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-eyebrow: 0.75rem;
+
+  /* Espaciado y layout */
+  --container-max: 75rem;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4.5rem, 8vw, 8rem);
+
+  /* Radios suaves, elevación y movimiento */
+  --radius-editorial: 12px;
+  --radius-arch: 999px 999px 14px 14px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 14px 36px rgba(36, 28, 22, 0.14);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+}

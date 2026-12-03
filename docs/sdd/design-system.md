@@ -1,6 +1,6 @@
 # Design System (`design-system.md`) — Laura Novoa Music
 
-Sistema de diseño editorial para **Laura Novoa Music**. Dirección: **lujo editorial contemporáneo en tonos dorados** — dorado champán contenido como acento protagonista sobre marfil, negro profundo y tonos cálidos, con espacios negativos generosos y cero efectos metálicos estridentes.
+Sistema de diseño editorial para **Laura Novoa Music**. Dirección: **lujo femenino, dulce, esbelto y glamoroso en tonos dorados** — predominio de fondos luminosos y románticos (marfil perla, crema y arena champán), espresso cálido suave para atmósferas nocturnas (sin negro corporativo plano), protagonismo de dorados luminosos, líneas finas de `1px`, curvas suaves y tipografía serif esbelta (`300`/`400` y cursivas).
 
 ---
 
@@ -9,100 +9,69 @@ Sistema de diseño editorial para **Laura Novoa Music**. Dirección: **lujo edit
 ### Tokens de color (`src/styles/tokens.css`)
 ```css
 :root {
-  /* Superficies oscuras (Negro profundo & obsidiana cálida) */
-  --color-obsidian-950: #0d0c0a;   /* Fondo Hero / Footer / Secciones nocturnas */
-  --color-obsidian-900: #161411;   /* Tarjetas oscuras / Superficie elevada */
-  --color-obsidian-800: #211d18;   /* Bordes sutiles / Superficie hover oscura */
+  /* Superficies luminosas y románticas (Predominantes) */
+  --color-pearl-50: #fdfbf7;       /* Marfil perla luminoso */
+  --color-ivory-50: #faf5ec;       /* Marfil crema cálido */
+  --color-ivory-100: #f5ecde;      /* Arena champán suave */
+  --color-ivory-200: #eadbc3;      /* Divisores cálidos suaves */
 
-  /* Superficies claras (Marfil & lino cálido) */
-  --color-ivory-50: #faf6ee;       /* Fondo editorial principal claro */
-  --color-ivory-100: #f3ece0;      /* Superficie secundaria / Tarjetas claras */
-  --color-ivory-200: #e5dbc9;      /* Divisores sutiles en claro */
+  /* Superficies oscuras cálidas (Espresso suave, sin negro duro) */
+  --color-obsidian-950: #241c16;   /* Espresso profundo cálido (Hero / Cierre) */
+  --color-obsidian-900: #2f251d;   /* Espresso suave (Footer) */
+  --color-obsidian-800: #3d3026;   /* Hover cálido en oscuro */
 
-  /* Acentos dorados (Dorado champán contenido) */
-  --color-champagne-300: #e6d1a7;  /* Hover / brillo suave en fondo oscuro */
-  --color-champagne-400: #d6b982;  /* Acento protagonista en fondo oscuro */
-  --color-champagne-500: #c5a365;  /* Relleno CTA / líneas editoriales */
-  --color-bronze-700: #7a5e2e;     /* Dorado oscuro accesible para texto/eyebrows sobre marfil */
+  /* Acentos dorados luminosos */
+  --color-champagne-100: #fbf3e2;  /* Texto claro cálido sobre espresso */
+  --color-champagne-200: #f0dfb8;  /* Champán luminoso */
+  --color-champagne-300: #e3c88e;  /* Oro suave satinado */
+  --color-champagne-400: #d4af63;  /* Dorado protagonista */
+  --color-champagne-500: #c49a48;  /* Oro satinado para botones y líneas */
+  --color-gold-600: #9f7934;       /* Oro envejecido para bordes en claro */
+  --color-bronze-700: #7a5921;     /* Bronce dorado accesible (>= 5.4:1) sobre marfil */
+
+  /* Degradados y halos dorados delicados */
+  --gradient-gold-satin: linear-gradient(125deg, #c9a252 0%, #f1dfb4 48%, #cfa857 100%);
+  --gradient-gold-hairline: linear-gradient(90deg, transparent 0%, rgba(196, 154, 72, 0.6) 50%, transparent 100%);
+  --glow-gold-soft: 0 8px 28px rgba(196, 154, 72, 0.24);
+  --glow-gold-frame: 0 18px 44px rgba(36, 28, 22, 0.14), 0 0 24px rgba(212, 175, 99, 0.14);
 
   /* Tintas de texto */
-  --color-ink-light: #faf6ee;      /* Texto principal sobre oscuro */
-  --color-ink-light-muted: #d6cdc0;/* Texto secundario sobre oscuro */
-  --color-ink-dark: #161411;       /* Texto principal sobre marfil */
-  --color-ink-dark-muted: #4a4235; /* Texto secundario sobre marfil */
+  --color-ink-light: #fdfbf7;
+  --color-ink-light-muted: #ebdfd0;
+  --color-ink-dark: #241c16;
+  --color-ink-dark-muted: #57483b;
 
-  /* Bordes y estado */
-  --border-subtle-dark: rgba(214, 185, 130, 0.28);
-  --border-subtle-light: rgba(122, 94, 46, 0.28);
-  --focus-ring: #d6b982;
+  /* Bordes, radios suaves y foco */
+  --border-subtle-dark: rgba(240, 223, 184, 0.34);
+  --border-subtle-light: rgba(159, 121, 52, 0.28);
+  --focus-ring: #e3c88e;
+  --radius-editorial: 12px;
+  --radius-arch: 999px 999px 14px 14px;
+  --radius-pill: 999px;
 }
 ```
 
 ### Matriz de contraste verificada (WCAG 2.1/2.2 AA)
-- **Sobre fondo oscuro (`#0d0c0a` / `#161411`):**
-  - `--color-ink-light` (`#faf6ee`): ~18:1 (AAA) — Texto principal y titulares.
-  - `--color-ink-light-muted` (`#d6cdc0`): ~12:1 (AAA) — Subtítulos y descripciones.
-  - `--color-champagne-400` (`#d6b982`): ~9.3:1 (AAA) — Eyebrows, iconos, enlaces y bordes activos.
-- **Sobre fondo marfil (`#faf6ee` / `#f3ece0`):**
-  - `--color-ink-dark` (`#161411`): ~17:1 (AAA) — Titulares y cuerpo de texto.
-  - `--color-ink-dark-muted` (`#4a4235`): ~9.4:1 (AAA) — Descripciones secundarias.
-  - `--color-bronze-700` (`#7a5e2e`): ~5.2:1 (AA) — Eyebrows, etiquetas y enlaces dorados sobre claro.
-  - *(Regla estricta: nunca usar `--color-champagne-400` ni `--color-champagne-500` para texto pequeño sobre marfil).*
-- **Botón CTA principal dorado (`--color-champagne-500` `#c5a365` con texto `--color-obsidian-950` `#0d0c0a`):** ~7.8:1 (AAA).
-- **Forced Colors Mode:** Definir `@media (forced-colors: active)` usando palabras clave del sistema (`Canvas`, `CanvasText`, `LinkText`, `Highlight`, `ButtonText`) y `outline` visible en lugar de depender de sombras o fondos.
+- **Sobre fondo luminoso (`#fdfbf7` / `#faf5ec` / `#f5ecde`):**
+  - `--color-ink-dark` (`#241c16`): ~14.5:1 (AAA).
+  - `--color-ink-dark-muted` (`#57483b`): ~7.5:1 (AAA).
+  - `--color-bronze-700` (`#7a5921`): ~5.4:1 (AA) — Enlaces y acentos dorados sobre marfil.
+- **Sobre fondo espresso cálido (`#241c16` / `#2f251d`):**
+  - `--color-ink-light` (`#fdfbf7`): ~15:1 (AAA).
+  - `--color-ink-light-muted` (`#ebdfd0`): ~11.5:1 (AAA).
+  - `--color-champagne-200` (`#f0dfb8`): ~11:1 (AAA).
+- **Botón CTA dorado satinado (`--gradient-gold-satin` con texto `#241c16`):** ~5.8:1+ en toda la superficie (AA).
 
 ---
 
-## 2. Tipografía editorial
-
-- **Display / Titulares (`--font-display`):** `'Cormorant Garamond', Georgia, serif` (pesos `400`, `500`, `600`, cursiva `400` para énfasis poéticos breves).
-- **Cuerpo / UI (`--font-sans`):** `'Plus Jakarta Sans', system-ui, -apple-system, sans-serif` (pesos `400`, `500`, `600`) — limpia, moderna y muy legible en móvil.
-- **Carga de fuentes:** En `index.html` mediante `<link rel="preconnect">` a `fonts.googleapis.com` y `fonts.gstatic.com` + `<link rel="stylesheet">` con `display=swap`. Prohibido `@import` en CSS.
-
-### Escala tipográfica fluida (máximo `<= 2.5x` mínimo para cumplir WCAG 1.4.4)
-```css
-:root {
-  --text-hero: clamp(2.25rem, 1.5rem + 3.2vw, 4.5rem);      /* 36px -> 72px */
-  --text-h2: clamp(1.75rem, 1.25rem + 2vw, 3rem);          /* 28px -> 48px */
-  --text-h3: clamp(1.25rem, 1.05rem + 0.8vw, 1.75rem);     /* 20px -> 28px */
-  --text-lead: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);/* 17px -> 20px */
-  --text-body: 1rem;                                        /* 16px base */
-  --text-sm: 0.875rem;                                      /* 14px */
-  --text-eyebrow: 0.75rem;                                  /* 12px uppercase, letter-spacing 0.18em */
-}
-```
+## 2. Tipografía esbelta y femenina
+- **Display / Titulares (`--font-display`):** `'Cormorant Garamond', Georgia, serif` en pesos ligeros (`300` y `400`) y cursivas elegantes (`italic 300/400`) con interlineado aireado (`1.12`–`1.2`).
+- **Cuerpo / UI (`--font-sans`):** `'Plus Jakarta Sans', system-ui, sans-serif` en pesos `300`, `400`, `500`, `600`.
+- Escala fluida `clamp()` con máximo `<= 2.5x` el mínimo (WCAG 1.4.4).
 
 ---
 
-## 3. Espaciado, ritmo y layout
-- **Contenedor máximo:** `--container-max: 75rem` (`1200px`) con padding lateral fluido `clamp(1.25rem, 4vw, 3rem)`.
-- **Ritmo vertical entre secciones:** `clamp(4.5rem, 8vw, 8.5rem)` — respiración editorial generosa.
-- **Alternancia tonal:** Ritmo editorial equilibrado entre secciones oscuras (`#0d0c0a`, Hero y Cierre/Footer) y secciones cálidas en marfil (`#faf6ee` / `#f3ece0`, Trayectoria, Momentos, Servicios, Galería, Testimonios) separadas por líneas finas de `1px` en dorado sutil.
-- **Contenedores multimedia (anti-CLS):**
-  - Hero visual: `aspect-ratio: 4 / 5` en móvil y `4 / 5` o `16 / 10` en desktop según composición.
-  - Trayectoria (retrato): `aspect-ratio: 4 / 5`.
-  - Galería: mezcla editorial `4 / 5`, `3 / 2` y `16 / 9`.
-  - Placeholders iniciales: marcos elegantes con borde `1px solid`, proporción real, icono minimalista o etiqueta editorial discreta (sin imágenes falsas).
-
----
-
-## 4. Componentes e interacción
-- **Botón CTA primario (`.btn-primary`):** Relleno dorado champán sólido (`#c5a365`), texto oscuro (`#0d0c0a`), `border-radius: 999px` o esquinas suaves (`2px` editorial), `min-block-size: 48px`, transición suave de color y elevación sutil (`0.25s ease`).
-- **Botón CTA secundario / Ghost (`.btn-secondary`):** Borde `1px solid`, fondo transparente, texto e icono de alto contraste.
-- **Botón de idioma (`ES | EN`):** `<button>` nativo accesible con estado activo claro (subrayado dorado + contraste AA, nunca solo color).
-- **Foco visible:**
-  ```css
-  :where(a, button):focus-visible {
-    outline: 2px solid var(--focus-ring);
-    outline-offset: 3px;
-  }
-  ```
-- **Movimiento discreto:** Transiciones cortas (`200ms–400ms cubic-bezier(0.22, 1, 0.36, 1)`) y `@media (prefers-reduced-motion: reduce)` que desactiva animaciones de entrada/desplazamiento.
-
----
-
-## 5. Patrones visuales prohibidos
-- Degradados metálicos estridentes, destellos o texturas doradas brillantes tipo plantilla.
-- Sombras pesadas difuminadas o bordes redondeados exagerados tipo tarjeta genérica SaaS.
-- Texto dorado claro sobre fondo blanco/marfil.
-- Carruseles automáticos agresivos o vídeos con `autoplay` con sonido.
+## 3. Composición, formas suaves y Hero Full-Bleed
+- **Hero Full-Bleed (`100dvh`):** Fondo atmosférico cálido a pantalla completa (listo para la fotografía real de Laura) con viñeta suave para contraste AA, `<h1>` esbelto centrado, línea fina dorada (`1px`) y CTA dorado satinado flotando sobre la escena.
+- **Header translúcido:** Flota sobre el Hero con fondo espresso translúcido (`backdrop-filter: blur(14px)`) y filete dorado inferior.
+- **Formas delicadas:** Esquinas suaves (`12px`), arcos editoriales (`--radius-arch`) en el retrato de Trayectoria, avatares circulares con aro dorado y líneas finas de `1px`.
